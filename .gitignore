@@ -1,69 +1,117 @@
+# ==========================================
 # Python
+# ==========================================
 __pycache__/
 *.py[cod]
 *.egg-info/
+build/
+dist/
 
+# ==========================================
 # Virtual environments
+# ==========================================
 .venv/
 venv/
 env/
 
-# Jupyter notebooks
+# ==========================================
+# Jupyter Notebook checkpoints
+# ==========================================
 .ipynb_checkpoints/
 
+# ==========================================
+# Local backups and archived experiments
+# ==========================================
+local_archive/
+archive/
+backup/
+
+# ==========================================
 # Datasets
-data/*
-!data/README.md
+# Allow selected datasets for reproducibility
+# ==========================================
 *.csv
 *.xlsx
 *.xls
 *.parquet
 
-# Allow published evaluation results
-!results/model_comparison.csv
-!results/stacking_all_results.csv
-!results/stacking_final_test_results.csv
+!data/raw/insurance.csv
+!data/processed/prepared_insurance.csv
+!data/processed/cleaned.csv
+!data/processed/train.csv
+!data/processed/validation.csv
+!data/processed/test.csv
 
-# Saved machine learning models
+# ==========================================
+# Published model evaluation results
+# ==========================================
+!results/*.csv
+
+# ==========================================
+# Trained machine learning models
+# ==========================================
 *.joblib
 *.pkl
 *.pickle
 *.h5
 *.onnx
+*.sav
 saved_models/
 models/
 
-# Training caches
+# ==========================================
+# Training and preprocessing caches
+# ==========================================
 stacking_preprocessing_cache/
 .cache/
 cache/
+*.tmp
 
-# Hyperparameter optimization
+# ==========================================
+# Hyperparameter optimization databases
+# ==========================================
 *.db
 *.sqlite
 *.sqlite3
 *_trials.csv
 
-# Individual predictions
+# ==========================================
+# Individual model predictions
+# ==========================================
 *_predictions.csv
 
-# Local backups
-local_archive/
-*.zip
+# ==========================================
+# Locally generated model results
+# ==========================================
+data/processed/model_results/
 
-# Environment variables
+# ==========================================
+# Environment variables and secrets
+# ==========================================
 .env
 .env.*
 
+# ==========================================
 # IDE configuration
+# ==========================================
 .vscode/
 .idea/
 
-# Temporary files
+# ==========================================
+# Logs
+# ==========================================
 *.log
-*.tmp
 
+# ==========================================
+# Compressed files
+# ==========================================
+*.zip
+*.rar
+*.7z
+
+# ==========================================
 # Operating system files
+# ==========================================
 .DS_Store
 Thumbs.db
 desktop.ini
