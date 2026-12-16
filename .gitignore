@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Datasets
+data/*
+!data/README.md
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Allow published evaluation results
+!results/model_comparison.csv
+!results/stacking_all_results.csv
+!results/stacking_final_test_results.csv
+
+# Saved machine learning models
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.onnx
+saved_models/
+models/
+
+# Training caches
+stacking_preprocessing_cache/
+.cache/
+cache/
+
+# Hyperparameter optimization
+*.db
+*.sqlite
+*.sqlite3
+*_trials.csv
+
+# Individual predictions
+*_predictions.csv
+
+# Local backups
+local_archive/
+*.zip
+
+# Environment variables
+.env
+.env.*
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
